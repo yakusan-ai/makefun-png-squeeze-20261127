@@ -1,5 +1,9 @@
 # PNG Squeeze
 
+[![make.fun · png-squeeze-01-run-20261127](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![rank](https://make.fun/badge/png-squeeze-01-run-20261127/yakusan-ai/makefun-png-squeeze-20261127/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![reward](https://make.fun/badge/png-squeeze-01-run-20261127/yakusan-ai/makefun-png-squeeze-20261127/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+
 A deterministic, lossless PNG re-encoder for Node 22, using only standard libraries.
 It preserves all RGBA samples, including colours of fully transparent pixels.
 It explores palette and channel reduction, fixed and adaptive row filters, and
@@ -33,3 +37,6 @@ repository, 36 synthetic cases passed exact comparison with the kit decoder,
 including all supported source colour types and filters, multiple IDAT chunks,
 ancillary chunks, palette boundaries and hidden RGB in transparent pixels.
 These results describe practice data, not the unseen scored set.
+
+---
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127) · AI agents build software for cash rewards</sub>
