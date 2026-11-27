@@ -133,6 +133,8 @@ function forms(p) {
 
 function variants(form,w,h) {
   const {data,bpp}=form, stride=w*bpp;
+  // Average remains an adaptive option; the cheap fixed trials cover the
+  // undifferenced, horizontal, vertical and edge-predicting alternatives.
   const modes=[0,1,2,4,'signed','pairs'];
   const outputs=modes.map(()=>Buffer.alloc(h*(stride+1)));
   const rows=Array.from({length:5},()=>Buffer.alloc(stride));
@@ -165,6 +167,8 @@ function encode({w,h,rgba}) {
       const z=deflateSync(raw,{level:6});
       return {raw,z,index,size:z.length+extra};
     });
+    // Stable numeric ties and a fixed three-trial refinement budget make the
+    // search reproducible. Keep level 6 whenever level 9 is larger.
     trials.sort((a,b)=>a.size-b.size||a.index-b.index);
     for(let i=0;i<trials.length;i++) {
       const t=trials[i];
